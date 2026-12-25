@@ -3,22 +3,26 @@ subtitle: Postdoctoral Associate | University of Florida
 author: Adam Moss
 url: https://adammoss95.github.io # root address of the site
 description: > # description of the site (multiple lines allowed)
-  I am an observational astronomer with a general interest in all things stellar. My research has
-  been focused on white dwarfs, specifically analyzing the occurence of magnetism within these
-  dead stars. Multiple channels contribute to the origin of magnetic fields, namely merger events,
-  crystallization, and fossil fields from prior evolution stages. Disentangling these channels is
-  complicated given the inherent difficulties of detecting fields in white dwarfs. To better 
-  understand magnetic white dwarfs, I use large telescopes such as the ARC 3.5m, the MMT 6.5m, and 
-  the Gemini 8m telescopes to obtain high-quality spectra and analyze the parameters of these
-  objects. <br /> <br />
-  Recently, we have been discovering white dwarfs that show variations in the depths of their
-  absorption features as they rotate. These "double-faced" white dwarfs likely have inhomogeneous
-  atmospheres, in which a magnetic field has altered the distribution of hydrogen and helium across
-  their surfaces. There are only a handful of these objects known currently, so expanding this 
-  class of objects is necessary to better constrain the range of atmosphere geometries, effective  
-  temperatures, and field strengths in these exotic white dwarfs. I am currently analyzing 
-  multi-epoch spectra from large surveys such as the SDSS and DESI to identify new double-faced
-  systems and conduct follow-up observations at large telescopes.
+  I am an observational astronomer with an interest in all things stellar. My research has
+  been focused on magnetic white dwarfs, studying how their fields form and how they impact 
+  different evolutionary processes. To do this, I use large spectroscopic surveys like DESI
+  to find new systems, improve sample statistics, and compare the results to evolution 
+  models. Multiple formation channels are needed to reproduce the range of systems we observe,   
+  with stellar mergers, crystallization, and main-sequence dynamos all likely contributing to 
+  the generation of magnetic fields. These surveys have been valuable for advancing our knowledge
+  of white dwarf magnetism while revealing how much we still do not understand, such as the 
+  geometry and structure of these fields. <br /> <br />
+  
+  I am also interested in observing variable systems. White dwarfs typically have simple and
+  stable atmospheres, but magnetic fields can alter the atmosphere by inhibiting 
+  convective transport of material. I use large  telescopes such as the ARC 3.5m, the MMT 6.5m, and the 
+  Gemini 8m to obtain high-quality spectra and study the atmospheres of these objects. Recently, we have 
+  been discovering more white dwarfs that show variations in the depths of their absorption features as they 
+  rotate. These "double-faced" white dwarfs likely have inhomogeneous atmospheres, in which a magnetic 
+  field has altered the distribution of elements across their surfaces. There are only a handful known currently, 
+  so more systems are necessary to better constrain the range of atmosphere geometries, effective temperatures, 
+  and field strengths in these exotic white dwarfs. I am currently analyzing multi-epoch spectra from large surveys 
+  such as the SDSS and DESI to identify new double-faced systems and conduct follow-up observations at large telescopes.
 
 permalink: /:slug
 
