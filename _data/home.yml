@@ -3,7 +3,7 @@ navbar_entries:
     url: /assets/Moss_CV.pdf
 
   - title: ADS Listing
-    url: https://ui.adsabs.harvard.edu/search/fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3Aastronomy%20OR%20database%3Aphysics)&q=author%3A%22moss%2Cadam%22%20inst%3A%22U%20OK%20Norman%22&sort=date%20desc%2C%20bibcode%20desc&p_=0
+    url: https://scixplorer.org/search?ads_compat=1&d=astrophysics&fromADS=True&p=1&q=author%3A%22moss%2Cadam%22+(orcid%3A0000-0001-7143-0890+OR+abs%3A%22white+dwarf%22)&sort=date+desc
 
   - title: Email
     url: "mailto:adamgregorymoss@gmail.com"
